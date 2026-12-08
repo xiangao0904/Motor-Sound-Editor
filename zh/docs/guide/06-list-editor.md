@@ -5,7 +5,9 @@ description: 以表格视图精确编辑牵引与制动关键帧，适合需要�
 
 # 列表编辑器
 
-图表编辑器是主要创作界面，但不是唯一入口。Motor Sound Editor 同时提供 **列表编辑器（List Editor）**，用于以表格方式处理关键帧数据。
+图表编辑器是主要创作界面，但不是唯一入口。Motor Sound Editor 同时提供 **列表编辑器（List Editor）**，用于以表格方式处理关键帧数据。打开方式是在图表空白处右键并选择 **Open list view editor**；当前版本中这是唯一入口。
+
+![图表右键菜单中的 Open list view editor 入口](/docs/chart-context-menu.png)
 
 当你需要批量查看、校对或精确输入大量关键帧时，列表编辑器会比图形化曲线提供更直接的数据反馈。
 

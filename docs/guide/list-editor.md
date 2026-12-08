@@ -5,7 +5,9 @@ description: Edit traction and brake keyframes in a table view when you need pre
 
 # List Editor
 
-The chart editor is the main creation surface, but it is not the only one. Motor Sound Editor also provides **List Editor**, a table-based way to work with keyframe data.
+The chart editor is the main creation surface, but it is not the only one. Motor Sound Editor also provides **List Editor**, a table-based way to work with keyframe data. To open it, right-click an empty area of the chart and choose **Open list view editor**; this is the only entry point in the current build.
+
+![Chart context menu with the Open list view editor entry](/docs/chart-context-menu.png)
 
 When you need to review, correct, or enter many keyframes precisely, the list editor offers more direct numeric feedback than the chart view.
 

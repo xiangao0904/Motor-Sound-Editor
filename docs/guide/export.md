@@ -7,9 +7,11 @@ description: Export motor sound projects for BVE, OpenBVE, and MTR.
 
 Open **Export Package** from the editor or a project card, choose a format and sample rate, then save the ZIP archive.
 
+![Export Package dialog with format and sample rate options](/docs/export-dialog.png)
+
 ## Included tracks
 
-Export includes tracks that are enabled, unmuted, and assigned audio. At least one such track is required. Hiding a track in the editor does not exclude it from export.
+Export includes tracks that have audio assigned and are not muted. At least one such track is required. Hiding a track in the editor does not exclude it from export.
 
 ## Package formats
 
@@ -21,7 +23,7 @@ Export includes tracks that are enabled, unmuted, and assigned audio. At least o
 
 OpenBVE uses `#MOTOR_P1`, `#MOTOR_P2`, `#MOTOR_B1`, and `#MOTOR_B2` in `train.dat`. Each row covers a 0.2 km/h speed step and contains a sound index, pitch, and volume. The `[Motor]` section in `sound.cfg` maps indices to WAV files. See the [official train.dat reference](https://openbve-project.net/documentation_hugo/en/trains/train_dat.html) and [sound.cfg reference](https://openbve-project.net/documentation_hugo/en/trains/sound_cfg.html).
 
-OpenBVE has two simultaneous motor sound slots for traction and two for braking. Export checks active tracks at every speed step and reports the speed if more than two are audible in either mode. Tracks may alternate across speed ranges. Project pitch multipliers are written as percentages (`×100`); project volumes are written on the nominal 128 scale. OpenBVE's effective loudness also depends on train performance parameters.
+OpenBVE has two simultaneous motor sound slots for traction and two for braking. Export checks active tracks at every speed step and reports the speed if more than two tracks have a volume greater than zero in either mode. Tracks may alternate across speed ranges. Project pitch multipliers are written as percentages (`×100`); project volumes are written on the nominal 128 scale. OpenBVE's effective loudness also depends on train performance parameters.
 
 The exported `train.dat` contains default vehicle parameters so the file can be parsed. Review acceleration, braking, car, and cab settings against your actual train before use. For an existing train, merge the four `#MOTOR_*` sections, `sound.cfg` motor entries, and WAV files into its folder.
 

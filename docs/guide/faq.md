@@ -26,7 +26,7 @@ Yes. As long as a track is audible and has valid audio assigned, the preview eng
 
 ## Are hidden tracks still audible?
 
-No. In the current implementation, preview uses only tracks that are enabled, unmuted, and not hidden.
+No. In the current implementation, preview uses only tracks that are unmuted and not hidden.
 
 ## If I replace a track's audio, does the old file stay in the project forever?
 

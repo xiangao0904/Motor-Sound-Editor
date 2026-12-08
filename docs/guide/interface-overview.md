@@ -34,3 +34,5 @@ After this page, continue with:
 1. [Home and Projects](/docs/guide/home)
 2. [Editor Workspace](/docs/guide/editor)
 3. [Audio Editor](/docs/guide/audio-editor)
+4. [Importing Projects](/docs/guide/import)
+5. [Troubleshooting](/docs/guide/troubleshooting)

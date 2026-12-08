@@ -12,13 +12,14 @@ Motor Sound Editor currently supports the following high‑frequency shortcuts a
 The following shortcuts are available in the editor page:
 
 - `Space`: Play / Pause preview
-- `Ctrl+S`: Save
+- `Ctrl+S`: Save. The editor has no visible Save button, so this is the only way to save from the editor.
 - `Ctrl+Shift+S`: Save As
 - `Ctrl+Z`: Undo
 - `Ctrl+Y`: Redo
 - `Ctrl+Shift+Z`: Redo
 - `Ctrl+D`: Clear current selection
-- `Delete`: Delete the selected keyframe point(s)
+- `Delete`: Delete the selected keyframe point
+- `Escape`: Close a dialog or context menu, or leave a draft-editing state
 
 ## Audio Editor
 

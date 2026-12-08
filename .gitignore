@@ -1,6 +1,7 @@
 .vitepress/cache
 .vitepress/dist
 node_modules
+.workbuddy/
 
 # Temporary branch-publishing artifacts; GitHub Pages now deploys from Actions.
 .nojekyll

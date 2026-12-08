@@ -34,3 +34,5 @@ Motor Sound Editor 有首页、项目编辑器和专用音频编辑器。首页�
 1. [首页](/zh/docs/guide/home)
 2. [编辑器工作区](/zh/docs/guide/editor)
 3. [音频编辑器](/zh/docs/guide/audio-editor)
+4. [导入工程](/zh/docs/guide/import)
+5. [故障排查](/zh/docs/guide/troubleshooting)

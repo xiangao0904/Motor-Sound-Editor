@@ -5,7 +5,9 @@ description: Review project metadata, statistics, save behavior, and project his
 
 # Project Details and Save
 
-This page explains what you can see in the project details dialog, what `.msep` is for, and how save behavior currently works.
+This page explains what you can see in the project details dialog, what `.msep` is for, and how save behavior currently works. Open the dialog by right-clicking an empty area of the chart and choosing **Project Details**; this is its only entry point.
+
+![Chart context menu with the Project Details entry](/docs/chart-context-menu.png)
 
 ## 1. Project details
 

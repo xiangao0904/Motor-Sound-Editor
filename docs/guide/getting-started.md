@@ -30,7 +30,7 @@ If you want working `.msep` projects to inspect right away, start with these exa
 ### Data and assets
 
 - **Assets**: Prepare at least one motor sound source file in `.wav` or `.ogg`.
-- **Parameters**: Prepare the train's basic performance values, such as maximum speed, acceleration, and brake deceleration.
+- **Parameters**: Prepare the train's maximum speed and acceleration. In the current build, acceleration is also used as brake deceleration, so there is no separate input for it.
 
 ## 2. Core workflow
 
@@ -67,7 +67,7 @@ You can experience the main features of the app through these six steps:
 
 1. Press `Space` to start playback.
 2. Use `W` to move the state toward traction and `S` to move it toward brake.
-3. Adjust **Current Speed**, or switch to **Select** mode and click empty space in the chart to change preview speed quickly.
+3. Adjust **Current Speed** in the left toolbar, or double-click an empty area of the chart to set the preview speed quickly.
 
 ### Step 5: Save the project
 
@@ -78,7 +78,7 @@ You can experience the main features of the app through these six steps:
 
 ![BVE export package output in Motor Sound Editor](/docs/output.png)
 
-1. Click **Export** in the toolbar or menu.
+1. Click **Export** in the editor's left toolbar, or use **Export** in a project card's right-click menu on Home.
 2. Choose **BVE** in the dialog.
 3. Select a sample rate, usually `44100 Hz`.
 4. The app generates a `.zip` package containing the required BVE files such as `vehicle.txt`, `motornoise.txt`, and converted WAV audio.

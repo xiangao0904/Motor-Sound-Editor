@@ -24,6 +24,7 @@ Each track comes with a small set of controls for editing and preview behavior:
 - **Color**: the chosen color appears in both the sidebar and the chart, making curves easier to distinguish.
 - **Show / Hide**: controls whether the track remains visible in the chart. In the current implementation, hidden tracks are also excluded from preview playback.
 - **Mute**: disables the track's audio output while keeping its editing data intact.
+- **Add / remove**: the `+` and `−` buttons in the track list header add a new track or delete the active track.
 
 ## 3. Audio asset management
 
@@ -43,4 +44,4 @@ Tracks and curve data are bound tightly but remain isolated from one another:
 
 ## 5. Source audio editing
 
-Select a track with assigned audio and open the dedicated [Audio Editor](/docs/guide/audio-editor) to work on loop joins, pitch contours, and selected frequencies. Click **Save to Project** to write the processed audio back to the track, then save the `.msep` project.
+Select a track with assigned audio, then click the gear button next to the audio file field in Track Details to open the dedicated [Audio Editor](/docs/guide/audio-editor). Use it to work on loop joins, pitch contours, and selected frequencies. Click **Save to Project** to write the processed audio back to the track, then save the `.msep` project.
