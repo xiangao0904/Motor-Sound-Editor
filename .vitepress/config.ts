@@ -328,7 +328,7 @@ export default defineConfig({
   appearance: false,
   themeConfig: {
     logo: {
-      src: "64x64.png",
+      src: "/64x64.png",
       alt: "Motor Sound Editor logo",
     },
     socialLinks: [
